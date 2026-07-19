@@ -4,6 +4,8 @@
 
 ---
 
+> GitHub: https://github.com/y8865816-coder/rishiqing
+
 ## 项目概述
 
 日事清是一个基于时间管理四象限法则的个人任务管理应用。
@@ -274,3 +276,4 @@ cd frontend && npm run dev
     - 任务成员数据有时未能正确存储到数据库
     - 文件编码导致中文乱码
     - 后端500错误可能与 members 字段查询相关
+
